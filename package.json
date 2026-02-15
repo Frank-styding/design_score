@@ -20,7 +20,7 @@
     "browser-image-compression": "^2.0.2",
     "formidable": "^3.5.4",
     "jose": "^6.1.0",
-    "next": "16.0.0",
+    "next": "16.1.5",
     "node-unrar-js": "^2.0.2",
     "react": "19.2.0",
     "react-dom": "19.2.0",
